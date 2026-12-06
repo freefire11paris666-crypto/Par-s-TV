@@ -1,0 +1,25 @@
+{
+  "background_color": "#ffffff",
+  "description": "PARIS TV: disfruta de televisión, deportes, entretenimiento, películas y mucho más.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "PARIS TV",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "PARIS TV",
+  "start_url": "/",
+  "theme_color": "#081326",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,&lt;svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27&gt;&lt;rect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23081326%27/&gt;&lt;path d=%27M24 18l24 14-24 14z%27 fill=%27%23f5c43b%27/&gt;&lt;/svg&gt;",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
